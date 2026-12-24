@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">GameDock</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Главная</string>
+    <string name="nav_games">Игры</string>
+    <string name="nav_settings">Настройки</string>
+    <string name="nav_log">Лог</string>
+    <string name="nav_hint_controls">Стрелки и Enter • Мышь</string>
+
+    <!-- Home -->
+    <string name="home_subtitle">Подключите смартфон по USB — ничего ставить не нужно</string>
+    <string name="home_usb_ready">USB готов</string>
+    <string name="home_usb_connected">Найдено по USB: %1$d</string>
+    <string name="home_usb_waiting">Ожидание телефона по USB</string>
+    <string name="home_usb_searching">Поиск устройств…</string>
+    <string name="home_usb_error">Ошибка USB</string>
+    <string name="home_devices_title">Подключённые телефоны</string>
+    <string name="home_devices_count">Устройств: %1$d</string>
+    <string name="home_connect_button">Подключить</string>
+    <string name="home_grant_usb_button">Разрешить USB</string>
+    <string name="home_device_selected">Выбран</string>
+    <string name="home_device_perm_granted">Доступ USB разрешён</string>
+    <string name="home_device_perm_needed">Нужно разрешение USB</string>
+    <string name="home_quick_quality">Профиль: %1$s • %2$d FPS • %3$d Мбит/с</string>
+    <string name="home_quick_refresh">Обновить</string>
+    <string name="home_empty_title">Телефон не подключён</string>
+    <string name="home_empty_desc">Соедините телефон с ТВ кабелем USB, включите «Отладка по USB» в настройках для разработчиков и нажмите «Обновить».</string>
+    <string name="home_open_log">Открыть лог</string>
+
+    <!-- Connection mode / Wi-Fi -->
+    <string name="home_mode_usb">USB-кабель</string>
+    <string name="home_mode_wifi">Wi-Fi (по IP)</string>
+    <string name="home_wifi_title">Подключение по Wi-Fi</string>
+    <string name="home_wifi_desc">На телефоне включите «Отладка по Wi-Fi» (или выполните adb tcpip 5555), затем укажите IP телефона в той же сети</string>
+    <string name="home_wifi_host_label">IP телефона</string>
+    <string name="home_wifi_port_label">Порт ADB</string>
+    <string name="home_wifi_connect_button">Подключить по Wi-Fi</string>
+
+    <!-- Connecting -->
+    <string name="connecting_title">Подключение к %1$s</string>
+    <string name="connecting_subtitle">Не отключайте кабель USB до запуска экрана</string>
+    <string name="connecting_subtitle_wifi">Не отключайте Wi-Fi до запуска экрана</string>
+    <string name="connecting_step_1_title">Доступ к устройству USB</string>
+    <string name="connecting_step_1_desc">Проверяем интерфейс ADB и разрешение Android USB Host</string>
+    <string name="connecting_step_2_title">Подключение ADB и ключи RSA</string>
+    <string name="connecting_step_2_desc">Устанавливаем защищённое соединение без программ на телефоне</string>
+    <string name="connecting_step_3_title">Нажми Разрешить на телефоне</string>
+    <string name="connecting_step_3_desc">Подтвердите «Разрешить отладку по USB» и отметьте «Всегда разрешать»</string>
+    <string name="connecting_step_1_wifi_title">Соединение с телефоном по сети</string>
+    <string name="connecting_step_1_wifi_desc">Открываем TCP-сокет ADB на указанном IP и порту</string>
+    <string name="connecting_step_3_wifi_desc">Если ключ ещё не разрешён, подтвердите «Разрешить отладку по Wi-Fi» на телефоне</string>
+    <string name="connecting_step_4_title">Загрузка и запуск scrcpy-server</string>
+    <string name="connecting_step_4_desc">Передача H.264 (%1$s) и ввод клавиатуры и мыши через UHID</string>
+    <string name="connecting_action_cancel">Отмена</string>
+    <string name="connecting_action_retry">Повторить</string>
+    <string name="connecting_action_log">Открыть лог</string>
+    <string name="connecting_status_waiting">Ожидаем подтверждения на телефоне…</string>
+    <string name="connecting_status_starting">Запускаем видеопоток H.264…</string>
+    <string name="connecting_status_error">Ошибка подключения</string>
+
+    <!-- Stream -->
+    <string name="stream_hint_panel">Захват мыши: клик по экрану • Выход из захвата: Ctrl+Alt • Панель: Menu</string>
+    <string name="stream_btn_back">Назад</string>
+    <string name="stream_btn_home">Домой</string>
+    <string name="stream_btn_menu">Меню</string>
+    <string name="stream_btn_capture">Захват</string>
+    <string name="stream_btn_release">Отпустить</string>
+    <string name="stream_btn_disconnect">Отключить</string>
+    <string name="stream_btn_show_panel">Панель</string>
+    <string name="stream_btn_hide_panel">Скрыть</string>
+    <string name="stream_capture_active">Захват активен • Выход: Ctrl+Alt</string>
+    <string name="stream_waiting_video">Ожидание первого кадра H.264…</string>
+    <string name="stream_status_error">Ошибка потока</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Настройки трансляции</string>
+    <string name="settings_subtitle">Параметры передаются в scrcpy-server v2.4 и сохраняются на ТВ</string>
+    <string name="settings_quality_title">Качество видео</string>
+    <string name="settings_quality_desc">Задаёт max_size видеопотока H.264</string>
+    <string name="settings_fps_title">Частота кадров (FPS)</string>
+    <string name="settings_fps_desc">60 FPS плавнее, 30 FPS стабильнее на слабом ТВ</string>
+    <string name="settings_bitrate_title">Битрейт</string>
+    <string name="settings_bitrate_desc">Битрейт H.264 при передаче по USB</string>
+    <string name="settings_bitrate_value">%1$d Мбит/с</string>
+    <string name="settings_mouse_title">Чувствительность мыши</string>
+    <string name="settings_mouse_desc">Множитель движения курсора UHID</string>
+    <string name="settings_mouse_value">%1$s×</string>
+    <string name="settings_reset">Сбросить</string>
+    <string name="settings_decrease">Уменьшить</string>
+    <string name="settings_increase">Увеличить</string>
+    <string name="settings_saved_note">Изменения применяются при следующем подключении</string>
+
+    <!-- Games -->
+    <string name="games_title">Игры</string>
+    <string name="games_soon_title">Скоро</string>
+    <string name="games_soon_desc">Здесь появится каталог игр и готовые профили управления клавиатурой и мышью для большого экрана.</string>
+    <string name="games_back_home">Вернуться на главную</string>
+
+    <!-- Log -->
+    <string name="log_title">Лог</string>
+    <string name="log_subtitle">Шаги USB, ADB, scrcpy-server и ошибки крупным шрифтом</string>
+    <string name="log_clear">Очистить</string>
+    <string name="log_empty">Записей пока нет</string>
+    <string name="log_autoscroll_on">Автопрокрутка: вкл</string>
+    <string name="log_autoscroll_off">Автопрокрутка: выкл</string>
+    <string name="log_count">Записей: %1$d</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_app_logo">Логотип GameDock</string>
+    <string name="cd_phone_icon">Смартфон</string>
+    <string name="cd_usb_icon">Статус USB</string>
+    <string name="cd_games_illustration">Иллюстрация игрового контроллера на док-станции</string>
+</resources>
